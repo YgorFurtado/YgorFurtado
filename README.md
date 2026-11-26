@@ -11,7 +11,7 @@
 
 ### About Me
 
-- Dual-degree undergraduate at **Federal University of ABC (UFABC)** in São Bernardo do Campo, SP, pursuing a **B.S. in Computer Science** (expected 2028) and a **B.S. in Science & Technology** (expected 2027).
+- Dual-degree undergraduate at **Federal University of ABC (UFABC)** in São Bernardo do Campo, SP, pursuing a **B.S. in Computer Science** and a **B.S. in Science & Technology**.
 - Hands-on experience building **electronics prototypes with Arduino** and performing **network analysis using graphs**.
 - **Languages:** Portuguese (Native) and English (C1).
 
